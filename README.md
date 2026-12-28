@@ -2,7 +2,7 @@
 
 ![VERSXCE](assets/banner.svg)
 
-### System integrator. Building Onloca and pak.
+### System integrator.
 
 </div>
 
