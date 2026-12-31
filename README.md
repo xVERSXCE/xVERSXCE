@@ -2,8 +2,6 @@
 
 ![VERSXCE](assets/banner.svg)
 
-### System integrator.
-
 </div>
 
 ---
@@ -12,12 +10,13 @@ Most of what I build runs locally. Your data stays on your machine.
 
 ## Currently building
 
-**pak** — one CLI over open package sources. No other package manager required.
-Windows has a package-manager zoo; pak is the way out. *(in development)*
+**[pak](https://github.com/xVERSXCE/pak)** — one CLI over open package sources
+on Windows. Installs portable apps from Scoop today, more sources to come.
+No other package manager required. *(v0.2.2, early prototype)*
 
 **Onloca** — a privacy-first local-AI launcher. Open models running on your
-own machine, with memory and skills. Cloud is optional, encrypted, and off
-unless you turn it on — designed so the operators cannot access your data.
+own machine, with memory and skills. Cloud stays off unless you turn it on,
+and the goal is that even the operators can't read your data.
 *(in development)*
 
 ## How I work
